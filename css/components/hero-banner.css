@@ -1,0 +1,13 @@
+.hero-banner {
+  background-size: cover;
+  background-position: center;
+  height: 300px;
+  padding: 100px;
+  color: white;
+  gap: 2px;
+}
+
+.container {
+  width: 70%;
+  margin: 0 auto;
+}
